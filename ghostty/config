@@ -52,8 +52,8 @@ selection-foreground = #000000
 cursor-style = block
 cursor-style-blink = false
 
-# Use bright palette colors for bold text (replaces bold-is-bright, deprecated since 1.2.0)
-bold-color = bright
+# Bold text color, same as the iTerm2 Default profile "Bold" color (#ff5e7d)
+bold-color = #ff5e7d
 
 # Remove dark fringing around red/green text edges
 alpha-blending = linear-corrected
